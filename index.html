@@ -3,76 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rifts Store | Roblox Items</title>
+    <title>Crud3 Shop | Roblox Market</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        body { background-color: #0a0a0a; }
-        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
-        .glow:hover { box-shadow: 0 0 20px rgba(59, 130, 246, 0.5); border-color: #3b82f6; }
+        body { 
+            background-color: #0d0d0d; 
+            color: #ffffff;
+        }
+        .card-glass {
+            background: #141414;
+            border: 1px solid #222;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+        .card-glass:hover {
+            border-color: #3b82f6;
+            box-shadow: 0 0 15px rgba(59, 130, 246, 0.2);
+        }
+        .input-dark {
+            background: #0a0a0a;
+            border: 1px solid #222;
+            color: white;
+        }
+        .input-dark:focus {
+            border-color: #3b82f6;
+            outline: none;
+        }
     </style>
 </head>
-<body class="text-gray-200 font-sans">
+<body class="font-sans antialiased">
 
-    <nav class="p-5 flex justify-between items-center max-w-6xl mx-auto">
-        <div class="text-2xl font-black tracking-tighter text-white">RIFTS<span class="text-blue-500">.</span></div>
-        <div class="space-x-6 text-sm font-medium">
-            <a href="#" class="hover:text-blue-400 transition">PRODUCTOS</a>
-            <a href="#" class="hover:text-blue-400 transition">SOPORTE</a>
+    <nav class="max-w-5xl mx-auto px-6 py-8 flex justify-between items-center">
+        <div class="text-xl font-bold tracking-tighter">
+            CRUD3 <span class="text-blue-500">SHOP</span>
+        </div>
+        <div class="flex gap-6 text-sm text-gray-400 font-medium">
+            <a href="#" class="hover:text-white transition">Catalog</a>
+            <a href="#" class="hover:text-white transition">Support</a>
         </div>
     </nav>
 
-    <header class="py-20 text-center">
-        <h1 class="text-5xl font-extrabold text-white mb-4">Epic Items Marketplace</h1>
-        <p class="text-gray-500 max-w-md mx-auto">Consigue los artículos más exclusivos de Dungeon Quest y otros juegos de Roblox.</p>
-    </header>
-
-    <main class="max-w-4xl mx-auto p-6">
+    <main class="max-w-5xl mx-auto px-6 py-10">
         
-        <div class="glass rounded-3xl p-8 flex flex-col md:flex-row gap-8 glow transition-all duration-300">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
             
-            <div class="w-full md:w-1/2 bg-gradient-to-br from-red-900/20 to-black rounded-2xl overflow-hidden border border-red-500/30">
-                <img src="https://img.freepik.com/premium-photo/glowing-red-sword-dark-background_925376-200.jpg" alt="Epic Flesh" class="w-full h-64 object-cover">
-            </div>
-
-            <div class="w-full md:w-1/2 flex flex-col justify-between">
-                <div>
-                    <div class="flex justify-between items-start">
-                        <h2 class="text-3xl font-bold text-white mb-2">Epic Flesh</h2>
-                        <span class="bg-blue-500/10 text-blue-400 text-xs font-bold px-3 py-1 rounded-full border border-blue-500/20">STOCKED</span>
-                    </div>
-                    <p class="text-gray-400 text-sm mb-6">Compatible con Dungeon Quest. Un arma legendaria con estadísticas de daño masivo y diseño orgánico único.</p>
-                    
-                    <ul class="text-sm space-y-2 mb-8 text-gray-300">
-                        <li class="flex items-center">✅ Entrega instantánea</li>
-                        <li class="flex items-center">✅ 100% Seguro</li>
-                        <li class="flex items-center">✅ Stats al máximo</li>
-                    </ul>
-                </div>
-
-                <div class="mt-auto">
-                    <div class="flex items-end gap-2 mb-4">
-                        <span class="text-4xl font-black text-white">$15.00</span>
-                        <span class="text-gray-500 mb-1">USD</span>
-                    </div>
-                    
-                    <a href="paypal.me/Crud317" target="_blank" class="block w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-4 rounded-xl text-center transition shadow-lg shadow-blue-900/20">
-                        Purchase Now
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <div class="mt-10 glass rounded-2xl p-6">
-            <h3 class="text-sm font-bold text-gray-400 uppercase tracking-widest mb-4">Información del Comprador</h3>
-            <input type="text" placeholder="Roblox Username" class="w-full bg-black/40 border border-white/10 p-4 rounded-xl focus:border-blue-500 outline-none transition text-white">
-            <p class="text-xs text-gray-600 mt-3">Asegúrate de que tu usuario sea correcto para evitar retrasos en la entrega.</p>
-        </div>
-
-    </main>
-
-    <footer class="py-10 text-center text-gray-600 text-xs">
-        &copy; 2024 RIFTS STORE. No afiliado con Roblox Corporation.
-    </footer>
-
-</body>
-</html>
+            <div class="lg:col-span-2 space-y-6">
+                <div class="card-glass overflow-hidden border-blue-500/20">
+                    <img src="https://img.freepik.com/premium-photo/glowing-red-sword-dark-background_925376-200.jpg" alt="Epic Flesh" class="w-full
